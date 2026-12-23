@@ -2,6 +2,7 @@
 title: "Kotlin"
 category: "メジャー"
 ext: "kt"
+official: "https://kotlinlang.org"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "Vala"
 category: "システム"
 ext: "vala"
+official: "https://vala.dev"
 ---
 
 ~~~~

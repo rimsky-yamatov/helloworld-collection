@@ -2,6 +2,7 @@
 title: "Bash"
 category: "シェル"
 ext: "sh"
+official: "https://gnu.org/software/bash/"
 ---
 
 ~~~~

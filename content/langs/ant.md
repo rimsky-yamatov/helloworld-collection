@@ -2,6 +2,7 @@
 title: "Ant"
 category: "データ・設定・ビルド"
 ext: "xml"
+official: "https://ant.apache.org"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "Borgo"
 category: "システム"
 ext: "brg"
+official: "https://github.com/borgo-lang/borgo"
 ---
 
 ~~~~

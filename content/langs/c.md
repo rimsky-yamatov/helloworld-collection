@@ -2,6 +2,7 @@
 title: "C"
 category: "メジャー"
 ext: "c"
+official: "https://open-std.org/jtc1/sc22/wg14/"
 ---
 
 ~~~~

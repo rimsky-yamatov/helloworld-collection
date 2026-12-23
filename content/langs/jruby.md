@@ -2,6 +2,7 @@
 title: "JRuby"
 category: "JVM・.NET"
 ext: "rb"
+official: "https://jruby.org"
 ---
 
 ~~~~

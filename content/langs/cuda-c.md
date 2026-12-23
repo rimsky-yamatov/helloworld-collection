@@ -2,6 +2,7 @@
 title: "CUDA C++"
 category: "システム"
 ext: "cu"
+official: "https://developer.nvidia.com/cuda-zone"
 ---
 
 ~~~~

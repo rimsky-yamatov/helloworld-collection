@@ -2,6 +2,7 @@
 title: "LLVM IR"
 category: "ハードウェア・低水準"
 ext: "ll"
+official: "https://llvm.org"
 ---
 
 ~~~~

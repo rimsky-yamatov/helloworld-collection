@@ -2,6 +2,7 @@
 title: "Ninja"
 category: "データ・設定・ビルド"
 ext: "ninja"
+official: "https://ninja-build.org"
 ---
 
 ~~~~

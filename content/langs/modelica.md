@@ -2,6 +2,7 @@
 title: "Modelica"
 category: "科学計算"
 ext: "mo"
+official: "https://modelica.org"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "Small Basic"
 category: "BASIC"
 ext: "sb"
+official: "https://smallbasic-publicwebsite.azurewebsites.net"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "REBOL"
 category: "スクリプト"
 ext: "r3"
+official: "https://rebol.com"
 ---
 
 ~~~~

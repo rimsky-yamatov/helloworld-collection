@@ -2,6 +2,7 @@
 title: "Cilk"
 category: "システム"
 ext: "cilk"
+official: "https://opencilk.org"
 ---
 
 ~~~~

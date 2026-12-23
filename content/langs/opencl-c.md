@@ -2,6 +2,7 @@
 title: "OpenCL C"
 category: "システム"
 ext: "cl"
+official: "https://khronos.org/opencl/"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "Koto"
 category: "スクリプト"
 ext: "koto"
+official: "https://koto.dev"
 ---
 
 ~~~~

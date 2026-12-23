@@ -2,6 +2,7 @@
 title: "Haskell"
 category: "関数型"
 ext: "hs"
+official: "https://haskell.org"
 ---
 
 ~~~~

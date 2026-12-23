@@ -2,6 +2,7 @@
 title: "Scala"
 category: "メジャー"
 ext: "scala"
+official: "https://scala-lang.org"
 ---
 
 ~~~~

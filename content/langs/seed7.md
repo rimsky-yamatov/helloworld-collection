@@ -2,6 +2,7 @@
 title: "Seed7"
 category: "システム"
 ext: "sd7"
+official: "https://seed7.sourceforge.net"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "GitHub Actions"
 category: "データ・設定・ビルド"
 ext: "yml"
+official: "https://docs.github.com/actions"
 ---
 
 ~~~~

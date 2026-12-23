@@ -2,6 +2,7 @@
 title: "Bend"
 category: "関数型"
 ext: "bend"
+official: "https://github.com/HigherOrderCO/Bend"
 ---
 
 ~~~~

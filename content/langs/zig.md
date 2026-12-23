@@ -2,6 +2,7 @@
 title: "Zig"
 category: "システム"
 ext: "zig"
+official: "https://ziglang.org"
 ---
 
 ~~~~

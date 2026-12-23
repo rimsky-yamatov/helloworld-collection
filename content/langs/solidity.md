@@ -2,6 +2,7 @@
 title: "Solidity"
 category: "スマートコントラクト・ゲーム・ビジュアル"
 ext: "sol"
+official: "https://soliditylang.org"
 ---
 
 ~~~~

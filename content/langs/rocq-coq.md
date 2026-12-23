@@ -2,6 +2,7 @@
 title: "Rocq (Coq)"
 category: "関数型"
 ext: "v"
+official: "https://rocq-prover.org"
 ---
 
 ~~~~

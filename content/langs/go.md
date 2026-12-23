@@ -2,6 +2,7 @@
 title: "Go"
 category: "メジャー"
 ext: "go"
+official: "https://go.dev"
 ---
 
 ~~~~

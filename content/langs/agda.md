@@ -2,6 +2,7 @@
 title: "Agda"
 category: "関数型"
 ext: "agda"
+official: "https://github.com/agda/agda"
 ---
 
 ~~~~

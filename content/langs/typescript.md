@@ -2,6 +2,7 @@
 title: "TypeScript"
 category: "メジャー"
 ext: "ts"
+official: "https://typescriptlang.org"
 ---
 
 ~~~~

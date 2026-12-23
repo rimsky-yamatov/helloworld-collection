@@ -2,6 +2,7 @@
 title: "PureScript"
 category: "関数型"
 ext: "purs"
+official: "https://purescript.org"
 ---
 
 ~~~~

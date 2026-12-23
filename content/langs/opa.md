@@ -2,6 +2,7 @@
 title: "Opa"
 category: "関数型"
 ext: "opa"
+official: "https://github.com/MLstate/opalang"
 ---
 
 ~~~~

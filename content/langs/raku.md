@@ -2,6 +2,7 @@
 title: "Raku"
 category: "スクリプト"
 ext: "raku"
+official: "https://raku.org"
 ---
 
 ~~~~

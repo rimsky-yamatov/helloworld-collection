@@ -2,6 +2,7 @@
 title: "Austral"
 category: "システム"
 ext: "aum"
+official: "https://austral-lang.org"
 ---
 
 ~~~~

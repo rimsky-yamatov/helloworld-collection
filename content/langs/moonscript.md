@@ -2,6 +2,7 @@
 title: "MoonScript"
 category: "スクリプト"
 ext: "moon"
+official: "https://moonscript.org"
 ---
 
 ~~~~

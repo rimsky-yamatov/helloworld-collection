@@ -2,6 +2,7 @@
 title: "Odin"
 category: "システム"
 ext: "odin"
+official: "https://odin-lang.org"
 ---
 
 ~~~~

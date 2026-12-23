@@ -2,6 +2,7 @@
 title: "Scratch"
 category: "スマートコントラクト・ゲーム・ビジュアル"
 ext: "txt"
+official: "https://scratch.mit.edu"
 ---
 
 ~~~~

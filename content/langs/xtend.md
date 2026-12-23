@@ -2,6 +2,7 @@
 title: "Xtend"
 category: "JVM・.NET"
 ext: "xtend"
+official: "https://eclipse.dev/Xtext/xtend/"
 ---
 
 ~~~~

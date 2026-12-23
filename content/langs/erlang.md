@@ -2,6 +2,7 @@
 title: "Erlang"
 category: "関数型"
 ext: "erl"
+official: "https://erlang.org"
 ---
 
 ~~~~

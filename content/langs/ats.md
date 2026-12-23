@@ -2,6 +2,7 @@
 title: "ATS"
 category: "システム"
 ext: "dats"
+official: "https://ats-lang.org"
 ---
 
 ~~~~

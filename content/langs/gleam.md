@@ -2,6 +2,7 @@
 title: "Gleam"
 category: "関数型"
 ext: "gleam"
+official: "https://gleam.run"
 ---
 
 ~~~~

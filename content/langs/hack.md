@@ -2,6 +2,7 @@
 title: "Hack"
 category: "Web・テンプレート"
 ext: "hack"
+official: "https://hacklang.org"
 ---
 
 ~~~~

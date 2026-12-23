@@ -2,6 +2,7 @@
 title: "Vale"
 category: "システム"
 ext: "vale"
+official: "https://vale.dev"
 ---
 
 ~~~~

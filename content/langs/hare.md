@@ -2,6 +2,7 @@
 title: "Hare"
 category: "システム"
 ext: "ha"
+official: "https://harelang.org"
 ---
 
 ~~~~

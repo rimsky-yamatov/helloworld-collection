@@ -2,6 +2,7 @@
 title: "C++"
 category: "メジャー"
 ext: "cpp"
+official: "https://isocpp.org"
 ---
 
 ~~~~

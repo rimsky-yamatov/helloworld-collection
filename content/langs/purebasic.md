@@ -2,6 +2,7 @@
 title: "PureBasic"
 category: "BASIC"
 ext: "pb"
+official: "https://purebasic.com"
 ---
 
 ~~~~

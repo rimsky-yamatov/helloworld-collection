@@ -2,6 +2,7 @@
 title: "Squirrel"
 category: "スクリプト"
 ext: "nut"
+official: "https://squirrel-lang.org"
 ---
 
 ~~~~

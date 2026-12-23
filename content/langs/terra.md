@@ -2,6 +2,7 @@
 title: "Terra"
 category: "システム"
 ext: "t"
+official: "https://terralang.org"
 ---
 
 ~~~~

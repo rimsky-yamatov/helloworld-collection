@@ -2,6 +2,7 @@
 title: "Ansible"
 category: "データ・設定・ビルド"
 ext: "yml"
+official: "https://ansible.com"
 ---
 
 ~~~~

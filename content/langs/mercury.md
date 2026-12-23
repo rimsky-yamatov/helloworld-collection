@@ -2,6 +2,7 @@
 title: "Mercury"
 category: "関数型"
 ext: "m"
+official: "https://mercurylang.org"
 ---
 
 ~~~~

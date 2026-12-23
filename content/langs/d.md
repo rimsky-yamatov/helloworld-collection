@@ -2,6 +2,7 @@
 title: "D"
 category: "システム"
 ext: "d"
+official: "https://dlang.org"
 ---
 
 ~~~~

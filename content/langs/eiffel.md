@@ -2,6 +2,7 @@
 title: "Eiffel"
 category: "システム"
 ext: "e"
+official: "https://eiffel.org"
 ---
 
 ~~~~

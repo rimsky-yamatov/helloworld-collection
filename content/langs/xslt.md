@@ -2,6 +2,7 @@
 title: "XSLT"
 category: "Web・テンプレート"
 ext: "xsl"
+official: "https://w3.org/TR/xslt-30/"
 ---
 
 ~~~~

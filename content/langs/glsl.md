@@ -2,6 +2,7 @@
 title: "GLSL"
 category: "ハードウェア・低水準"
 ext: "glsl"
+official: "https://khronos.org/opengl/"
 ---
 
 ~~~~

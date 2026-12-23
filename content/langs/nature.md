@@ -2,6 +2,7 @@
 title: "Nature"
 category: "システム"
 ext: "n"
+official: "https://nature-lang.org"
 ---
 
 ~~~~

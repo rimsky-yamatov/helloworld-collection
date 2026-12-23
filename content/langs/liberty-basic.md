@@ -2,6 +2,7 @@
 title: "Liberty BASIC"
 category: "BASIC"
 ext: "bas"
+official: "https://libertybasic.com"
 ---
 
 ~~~~

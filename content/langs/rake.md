@@ -2,6 +2,7 @@
 title: "Rake"
 category: "データ・設定・ビルド"
 ext: "rake"
+official: "https://github.com/ruby/rake"
 ---
 
 ~~~~

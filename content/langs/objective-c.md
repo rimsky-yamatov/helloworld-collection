@@ -2,6 +2,7 @@
 title: "Objective-C"
 category: "システム"
 ext: "m"
+official: "https://developer.apple.com"
 ---
 
 ~~~~

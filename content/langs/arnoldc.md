@@ -2,6 +2,7 @@
 title: "ArnoldC"
 category: "難解言語"
 ext: "arnoldc"
+official: "https://github.com/lhartikk/ArnoldC"
 ---
 
 ~~~~

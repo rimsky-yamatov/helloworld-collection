@@ -2,6 +2,7 @@
 title: "Ur/Web"
 category: "関数型"
 ext: "ur"
+official: "https://impredicative.com/ur/"
 ---
 
 ~~~~

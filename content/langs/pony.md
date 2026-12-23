@@ -2,6 +2,7 @@
 title: "Pony"
 category: "システム"
 ext: "pony"
+official: "https://ponylang.io"
 ---
 
 ~~~~

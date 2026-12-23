@@ -2,6 +2,7 @@
 title: "AWK"
 category: "スクリプト"
 ext: "awk"
+official: "https://gnu.org/software/gawk/"
 ---
 
 ~~~~

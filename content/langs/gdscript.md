@@ -2,6 +2,7 @@
 title: "GDScript"
 category: "スマートコントラクト・ゲーム・ビジュアル"
 ext: "gd"
+official: "https://godotengine.org"
 ---
 
 ~~~~

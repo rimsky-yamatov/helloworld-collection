@@ -2,6 +2,7 @@
 title: "SVG"
 category: "Web・テンプレート"
 ext: "svg"
+official: "https://w3.org/Graphics/SVG/"
 ---
 
 ~~~~

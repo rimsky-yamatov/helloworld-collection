@@ -2,6 +2,7 @@
 title: "Elm"
 category: "関数型"
 ext: "elm"
+official: "https://elm-lang.org"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "Xonsh"
 category: "シェル"
 ext: "xsh"
+official: "https://xon.sh"
 ---
 
 ~~~~

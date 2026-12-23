@@ -2,6 +2,7 @@
 title: "Move"
 category: "スマートコントラクト・ゲーム・ビジュアル"
 ext: "move"
+official: "https://move-language.github.io/move/"
 ---
 
 ~~~~

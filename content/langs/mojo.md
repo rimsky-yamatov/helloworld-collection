@@ -2,6 +2,7 @@
 title: "Mojo"
 category: "システム"
 ext: "mojo"
+official: "https://modular.com/mojo"
 ---
 
 ~~~~

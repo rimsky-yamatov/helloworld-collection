@@ -2,6 +2,7 @@
 title: "COBOL"
 category: "歴史的・業務系"
 ext: "cob"
+official: "https://iso.org/standard/74527.html"
 ---
 
 ~~~~

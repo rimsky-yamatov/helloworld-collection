@@ -2,6 +2,7 @@
 title: "LOLCODE"
 category: "難解言語"
 ext: "lol"
+official: "https://lolcode.org"
 ---
 
 ~~~~

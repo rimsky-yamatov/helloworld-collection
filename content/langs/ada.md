@@ -2,6 +2,7 @@
 title: "Ada"
 category: "システム"
 ext: "adb"
+official: "https://ada-lang.io"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "WebAssembly (WAT)"
 category: "ハードウェア・低水準"
 ext: "wat"
+official: "https://webassembly.org"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "Vyper"
 category: "スマートコントラクト・ゲーム・ビジュアル"
 ext: "vy"
+official: "https://vyperlang.org"
 ---
 
 ~~~~

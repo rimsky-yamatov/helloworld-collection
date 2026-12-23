@@ -2,6 +2,7 @@
 title: "Inko"
 category: "システム"
 ext: "inko"
+official: "https://inko-lang.org"
 ---
 
 ~~~~

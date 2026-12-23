@@ -2,6 +2,7 @@
 title: "Unison"
 category: "関数型"
 ext: "u"
+official: "https://unison-lang.org"
 ---
 
 ~~~~

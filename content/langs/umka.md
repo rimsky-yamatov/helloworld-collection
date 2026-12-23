@@ -2,6 +2,7 @@
 title: "Umka"
 category: "スクリプト"
 ext: "um"
+official: "https://github.com/vtereshkov/umka-lang"
 ---
 
 ~~~~

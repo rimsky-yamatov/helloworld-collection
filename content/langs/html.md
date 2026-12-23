@@ -2,6 +2,7 @@
 title: "HTML"
 category: "Web・テンプレート"
 ext: "html"
+official: "https://html.spec.whatwg.org"
 ---
 
 ~~~~

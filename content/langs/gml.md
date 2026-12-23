@@ -2,6 +2,7 @@
 title: "GML"
 category: "スマートコントラクト・ゲーム・ビジュアル"
 ext: "gml"
+official: "https://gamemaker.io"
 ---
 
 ~~~~

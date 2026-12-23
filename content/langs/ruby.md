@@ -2,6 +2,7 @@
 title: "Ruby"
 category: "メジャー"
 ext: "rb"
+official: "https://ruby-lang.org"
 ---
 
 ~~~~

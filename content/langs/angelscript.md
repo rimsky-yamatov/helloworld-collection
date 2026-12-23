@@ -2,6 +2,7 @@
 title: "AngelScript"
 category: "スクリプト"
 ext: "as"
+official: "https://angelcode.com/angelscript/"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "Java"
 category: "メジャー"
 ext: "java"
+official: "https://dev.java"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "PromQL"
 category: "データ・設定・ビルド"
 ext: "promql"
+official: "https://prometheus.io"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "LaTeX"
 category: "データ・設定・ビルド"
 ext: "tex"
+official: "https://latex-project.org"
 ---
 
 ~~~~

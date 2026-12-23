@@ -2,6 +2,7 @@
 title: "Pawn"
 category: "スクリプト"
 ext: "pwn"
+official: "https://compuphase.com/pawn/pawn.htm"
 ---
 
 ~~~~

@@ -2,6 +2,7 @@
 title: "Gambas"
 category: "BASIC"
 ext: "gambas"
+official: "https://gambas.sourceforge.net"
 ---
 
 ~~~~

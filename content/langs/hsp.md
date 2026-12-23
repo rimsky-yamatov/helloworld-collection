@@ -2,6 +2,7 @@
 title: "HSP"
 category: "BASIC"
 ext: "hsp"
+official: "https://hsp.tv"
 ---
 
 ~~~~

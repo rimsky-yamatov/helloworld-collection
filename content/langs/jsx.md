@@ -2,6 +2,7 @@
 title: "JSX"
 category: "Web・テンプレート"
 ext: "jsx"
+official: "https://react.dev"
 ---
 
 ~~~~

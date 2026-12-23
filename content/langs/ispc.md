@@ -2,6 +2,7 @@
 title: "ISPC"
 category: "システム"
 ext: "ispc"
+official: "https://ispc.github.io"
 ---
 
 ~~~~

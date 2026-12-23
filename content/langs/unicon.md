@@ -2,6 +2,7 @@
 title: "Unicon"
 category: "スクリプト"
 ext: "icn"
+official: "https://unicon.org"
 ---
 
 ~~~~

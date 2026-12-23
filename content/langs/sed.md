@@ -2,6 +2,7 @@
 title: "sed"
 category: "スクリプト"
 ext: "sed"
+official: "https://gnu.org/software/sed/"
 ---
 
 ~~~~
