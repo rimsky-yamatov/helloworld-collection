@@ -1,0 +1,14 @@
+---
+title: "Austral"
+category: "システム"
+ext: "aum"
+---
+
+~~~~
+module body Hello is
+    function main(): ExitCode is
+        printLn("Hello, World!");
+        return ExitSuccess();
+    end;
+end module body.
+~~~~
