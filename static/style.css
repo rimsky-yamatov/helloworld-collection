@@ -28,3 +28,29 @@ section { scroll-margin-top: 1rem; }
 pre { margin: 0; padding: .9rem 1rem; overflow-x: auto; line-height: 1.5; font-size: .9rem; }
 .related { display: flex; flex-wrap: wrap; gap: .2rem 1rem; list-style: none; padding: 0; }
 footer { border-top: 1px solid var(--line); padding: 1rem 0; font-size: .85rem; }
+
+/* トップページ */
+.wrap { max-width: 72rem; }
+.intro { padding: .5rem 0 1.2rem; border-bottom: 1px solid var(--line); }
+.intro h1 { margin: .5rem 0 0; }
+.intro p { margin: .2rem 0 .8rem; color: var(--sub); }
+.layout { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 2rem; margin-top: 1.2rem; align-items: start; }
+.side h3 { margin: 0 0 .2rem; font-size: .75rem; color: var(--sub); }
+.group { margin-bottom: 1.1rem; }
+.side a { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .25rem .6rem; border-radius: 4px; color: var(--fg); text-decoration: none; font-size: .9rem; }
+.side a:hover { background: var(--box); }
+.side a.on { background: #1f3a4d; color: #fff; }
+.side small { opacity: .65; }
+section h2 { margin-top: 0; }
+.grid { grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .7rem; }
+.grid li { min-width: 0; }
+.grid a { padding: .7rem .8rem; gap: .4rem; color: var(--fg); }
+.grid b { color: var(--link); }
+.grid code { display: block; padding: .3rem .5rem; background: var(--bg); border-radius: 3px; font-size: .75rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 44rem) {
+  .layout { grid-template-columns: 1fr; gap: 1rem; }
+  .side { display: flex; flex-direction: column; gap: .5rem; }
+  .group { display: flex; flex-wrap: wrap; gap: .3rem; margin: 0; }
+  .side h3 { width: 100%; margin: 0; }
+  .side a { border: 1px solid var(--line); font-size: .8rem; padding: .15rem .5rem; }
+}

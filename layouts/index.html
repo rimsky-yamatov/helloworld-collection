@@ -1,31 +1,62 @@
 {{ define "main" }}
 {{ $pages := where site.RegularPages "Section" "langs" }}
-{{ $groups := $pages.GroupByParam "category" }}
-<h1>いろいろな言語の "Hello, World!"</h1>
-<p>全{{ len $pages }}件。言語名を選ぶとコードと公式サイトへのリンクが表示されます。</p>
-<input id="q" type="search" placeholder="言語名で検索" aria-label="言語名で検索" autocomplete="off">
-<nav class="cats">{{ range $i, $g := $groups }}<a href="#c{{ $i }}">{{ $g.Key }} <small>{{ len $g.Pages }}</small></a>{{ end }}</nav>
-<p id="none" hidden>該当する言語はありません。</p>
-{{ range $i, $g := $groups }}
+{{ $groups := slice
+  (dict "h" "よく使う" "c" (slice "メジャー" "スクリプト" "シェル" "Web・テンプレート" "データ・設定・ビルド"))
+  (dict "h" "言語の系統" "c" (slice "システム" "関数型" "JVM・.NET" "科学計算" "ハードウェア・低水準"))
+  (dict "h" "いろいろ" "c" (slice "BASIC" "歴史的・業務系" "日本語プログラミング言語" "スマートコントラクト・ゲーム・ビジュアル" "難解言語")) }}
+<div class="intro">
+  <h1>いろいろな言語の "Hello, World!"</h1>
+  <p>全{{ len $pages }}件。分類を選ぶか、名前で検索してください。</p>
+  <input id="q" type="search" placeholder="言語名で検索（例: Rust）" aria-label="言語名で検索" autocomplete="off">
+</div>
+<div class="layout">
+<nav class="side">
+{{ $i := 0 }}
+{{ range $groups }}<div class="group"><h3>{{ .h }}</h3>{{ range .c }}{{ $n := len (where $pages "Params.category" .) }}<a href="#c{{ $i }}" data-id="c{{ $i }}">{{ . }}<small>{{ $n }}</small></a>{{ $i = add $i 1 }}{{ end }}</div>{{ end }}
+</nav>
+<div>
+<p id="status" hidden></p>
+{{ $i = 0 }}
+{{ range $groups }}{{ range .c }}
 <section id="c{{ $i }}">
-<h2>{{ $g.Key }}</h2>
-<ul class="grid">{{ range $g.Pages.ByTitle }}<li><a href="{{ .RelPermalink }}"><b>{{ .Title }}</b><span>.{{ .Params.ext }}</span></a></li>{{ end }}</ul>
+<h2>{{ . }}</h2>
+<ul class="grid">{{ range (where $pages "Params.category" .).ByTitle }}
+{{- $line := "" }}{{ range split .RawContent "\n" }}{{ if and (not $line) (findRE `(?i)hello|olleh` .) }}{{ $line = trim . " \t\r" }}{{ end }}{{ end }}
+<li data-name="{{ lower .Title }}"><a href="{{ .RelPermalink }}"><b>{{ .Title }}</b><code>{{ $line | default "（コードを見る）" }}</code></a></li>{{ end }}
+</ul>
 </section>
-{{ end }}
+{{ $i = add $i 1 }}{{ end }}{{ end }}
+</div>
+</div>
 <script>
-var q = document.getElementById('q');
-q.addEventListener('input', function () {
-  var v = q.value.toLowerCase(), total = 0;
-  document.querySelectorAll('section').forEach(function (s) {
+var q = document.getElementById('q'), status = document.getElementById('status');
+var secs = document.querySelectorAll('section'), links = document.querySelectorAll('.side a');
+function show() {
+  var v = q.value.trim().toLowerCase(), id = location.hash.slice(1), total = 0;
+  if (!document.getElementById(id)) id = 'c0';
+  secs.forEach(function (s) {
     var n = 0;
     s.querySelectorAll('li').forEach(function (li) {
-      li.hidden = li.querySelector('b').textContent.toLowerCase().indexOf(v) < 0;
+      li.hidden = v !== '' && li.dataset.name.indexOf(v) < 0;
       if (!li.hidden) n++;
     });
-    s.hidden = !n;
+    s.hidden = v ? n === 0 : s.id !== id;
     total += n;
   });
-  document.getElementById('none').hidden = total > 0;
+  links.forEach(function (a) { a.classList.toggle('on', !v && a.dataset.id === id); });
+  status.hidden = !v;
+  status.textContent = total ? '検索結果: ' + total + '件' : '該当する言語はありません。';
+}
+q.addEventListener('input', show);
+links.forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    q.value = '';
+    history.replaceState(null, '', a.getAttribute('href'));
+    show();
+  });
 });
+window.addEventListener('hashchange', show);
+show();
 </script>
 {{ end }}
