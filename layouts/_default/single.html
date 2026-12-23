@@ -1,5 +1,21 @@
 {{ define "main" }}
+<p class="crumb"><a href="{{ "" | relURL }}">一覧</a> / {{ .Params.category }}</p>
 <h1>{{ .Title }}</h1>
-<p>分類: {{ .Params.category }} / 拡張子: .{{ .Params.ext }}</p>
+{{ with .Params.official }}<p><a class="official" href="{{ . }}" rel="noopener">公式・関連サイト ↗</a> <small>{{ (urls.Parse .).Host }}</small></p>{{ end }}
+<div class="code">
+<div class="bar"><span>hello.{{ .Params.ext }}</span><button type="button" id="copy">コピー</button></div>
 {{ .Content }}
+</div>
+{{ $list := (where site.RegularPages "Params.category" .Params.category).ByTitle }}
+<h2>同じ分類の言語</h2>
+<ul class="related">{{ range $list }}<li>{{ if eq .RelPermalink $.RelPermalink }}<b>{{ .Title }}</b>{{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</li>{{ end }}</ul>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.querySelector('.code code').textContent).then(function () {
+    b.textContent = 'コピーしました';
+    setTimeout(function () { b.textContent = 'コピー'; }, 1500);
+  });
+});
+</script>
 {{ end }}

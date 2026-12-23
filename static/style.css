@@ -1,5 +1,30 @@
-body { max-width: 50em; margin: 1em auto; padding: 0 1em; font-family: serif; line-height: 1.6; color: #000; background: #fff; }
-h1 { font-size: 1.6em; }
-h2 { font-size: 1.15em; border-bottom: 1px solid #999; }
-.list { columns: 13em; padding-left: 1.4em; }
-pre { background: #f4f4f4; border: 1px solid #ccc; padding: .7em; overflow-x: auto; line-height: 1.4; }
+:root { color-scheme: light dark; --bg: #fbfaf7; --fg: #222; --sub: #6b6b66; --line: #dcd9d0; --box: #fff; --link: #14508c; --head: #1f3a4d; }
+@media (prefers-color-scheme: dark) { :root { --bg: #17181a; --fg: #e4e2dd; --sub: #9b9a94; --line: #35373b; --box: #202225; --link: #8dbbe8; --head: #0f222f; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif; line-height: 1.7; }
+a { color: var(--link); }
+[hidden] { display: none !important; }
+.wrap { max-width: 60rem; margin: 0 auto; padding: 0 1rem; }
+header { background: var(--head); }
+header .wrap { display: flex; justify-content: space-between; align-items: center; min-height: 3.2rem; }
+header a { color: #fff; text-decoration: none; }
+.brand { font-weight: bold; font-size: 1.1rem; }
+main { padding-top: 1rem; padding-bottom: 3rem; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1.05rem; margin-top: 2rem; padding-left: .6rem; border-left: 4px solid var(--head); }
+section { scroll-margin-top: 1rem; }
+#q { width: 100%; max-width: 24rem; padding: .5rem .7rem; font: inherit; color: var(--fg); background: var(--box); border: 1px solid var(--line); border-radius: 3px; }
+.cats { display: flex; flex-wrap: wrap; gap: .2rem 1rem; margin-top: 1rem; font-size: .9rem; }
+.cats small, .crumb, .grid span, footer { color: var(--sub); }
+.grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: .4rem; }
+.grid a { display: flex; flex-direction: column; height: 100%; padding: .45rem .7rem; background: var(--box); border: 1px solid var(--line); border-radius: 3px; text-decoration: none; line-height: 1.4; }
+.grid a:hover { border-color: var(--link); }
+.grid b { font-weight: 600; overflow-wrap: anywhere; }
+.grid span { font-size: .75rem; }
+.official { display: inline-block; padding: .25rem .8rem; border: 1px solid var(--link); border-radius: 3px; text-decoration: none; }
+.code { background: var(--box); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.bar { display: flex; justify-content: space-between; align-items: center; padding: .3rem .8rem; border-bottom: 1px solid var(--line); font: .85rem ui-monospace, Consolas, monospace; }
+.bar button { font: inherit; cursor: pointer; }
+pre { margin: 0; padding: .9rem 1rem; overflow-x: auto; line-height: 1.5; font-size: .9rem; }
+.related { display: flex; flex-wrap: wrap; gap: .2rem 1rem; list-style: none; padding: 0; }
+footer { border-top: 1px solid var(--line); padding: 1rem 0; font-size: .85rem; }

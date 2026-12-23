@@ -1,25 +1,31 @@
 {{ define "main" }}
-<h1>{{ site.Title }}</h1>
 {{ $pages := where site.RegularPages "Section" "langs" }}
-<p>いろいろな言語で "Hello, World!" を書いたもの。全{{ len $pages }}言語。</p>
-<p><label>言語名で絞り込み: <input id="q" type="search" autocomplete="off"></label></p>
-{{ range $pages.GroupByParam "category" }}
-<section>
-<h2>{{ .Key }}</h2>
-<ul class="list">{{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+{{ $groups := $pages.GroupByParam "category" }}
+<h1>いろいろな言語の "Hello, World!"</h1>
+<p>全{{ len $pages }}件。言語名を選ぶとコードと公式サイトへのリンクが表示されます。</p>
+<input id="q" type="search" placeholder="言語名で検索" aria-label="言語名で検索" autocomplete="off">
+<nav class="cats">{{ range $i, $g := $groups }}<a href="#c{{ $i }}">{{ $g.Key }} <small>{{ len $g.Pages }}</small></a>{{ end }}</nav>
+<p id="none" hidden>該当する言語はありません。</p>
+{{ range $i, $g := $groups }}
+<section id="c{{ $i }}">
+<h2>{{ $g.Key }}</h2>
+<ul class="grid">{{ range $g.Pages.ByTitle }}<li><a href="{{ .RelPermalink }}"><b>{{ .Title }}</b><span>.{{ .Params.ext }}</span></a></li>{{ end }}</ul>
 </section>
 {{ end }}
 <script>
-document.getElementById('q').addEventListener('input', function () {
-  var q = this.value.toLowerCase();
+var q = document.getElementById('q');
+q.addEventListener('input', function () {
+  var v = q.value.toLowerCase(), total = 0;
   document.querySelectorAll('section').forEach(function (s) {
     var n = 0;
     s.querySelectorAll('li').forEach(function (li) {
-      li.hidden = li.textContent.toLowerCase().indexOf(q) < 0;
+      li.hidden = li.querySelector('b').textContent.toLowerCase().indexOf(v) < 0;
       if (!li.hidden) n++;
     });
     s.hidden = !n;
+    total += n;
   });
+  document.getElementById('none').hidden = total > 0;
 });
 </script>
 {{ end }}
