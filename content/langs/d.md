@@ -1,0 +1,13 @@
+---
+title: "D"
+category: "システム"
+ext: "d"
+---
+
+~~~~
+import std.stdio;
+
+void main() {
+    writeln("Hello, World!");
+}
+~~~~
