@@ -1,0 +1,6 @@
+baseURL = "https://rimsky-yamatov.github.io/helloworld-collection/"
+languageCode = "ja"
+title = "Hello, World! 集"
+disableKinds = ["taxonomy", "term", "RSS"]
+[markup.highlight]
+codeFences = false

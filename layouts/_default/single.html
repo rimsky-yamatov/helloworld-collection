@@ -1,0 +1,5 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<p>分類: {{ .Params.category }} / 拡張子: .{{ .Params.ext }}</p>
+{{ .Content }}
+{{ end }}

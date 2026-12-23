@@ -1,0 +1,25 @@
+{{ define "main" }}
+<h1>{{ site.Title }}</h1>
+{{ $pages := where site.RegularPages "Section" "langs" }}
+<p>いろいろな言語で "Hello, World!" を書いたもの。全{{ len $pages }}言語。</p>
+<p><label>言語名で絞り込み: <input id="q" type="search" autocomplete="off"></label></p>
+{{ range $pages.GroupByParam "category" }}
+<section>
+<h2>{{ .Key }}</h2>
+<ul class="list">{{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+</section>
+{{ end }}
+<script>
+document.getElementById('q').addEventListener('input', function () {
+  var q = this.value.toLowerCase();
+  document.querySelectorAll('section').forEach(function (s) {
+    var n = 0;
+    s.querySelectorAll('li').forEach(function (li) {
+      li.hidden = li.textContent.toLowerCase().indexOf(q) < 0;
+      if (!li.hidden) n++;
+    });
+    s.hidden = !n;
+  });
+});
+</script>
+{{ end }}
