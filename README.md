@@ -1,6 +1,6 @@
 # Hello, World! 集
 
-有名な言語からマイナーな言語、難解言語まで、367の言語・記法で書いた "Hello, World!" を集めたサイトです。
+有名な言語からマイナーな言語、難解言語まで、382の言語・記法で書いた "Hello, World!" を集めたサイトです。
 
 **公開サイト: https://rimsky-yamatov.github.io/helloworld-collection/**
 
