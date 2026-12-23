@@ -1,0 +1,17 @@
+---
+title: "Move"
+category: "スマートコントラクト・ゲーム・ビジュアル"
+ext: "move"
+---
+
+~~~~
+module hello::hello {
+    use std::debug;
+    use std::string::utf8;
+
+    #[test]
+    fun hello() {
+        debug::print(&utf8(b"Hello, World!"));
+    }
+}
+~~~~
